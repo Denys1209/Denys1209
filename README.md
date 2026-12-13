@@ -1,3 +1,5 @@
+[![Denys Ilchenko — Junior Software Engineer](./assets/github-banner.png)](https://denys1209.github.io/PersonalWebsite/)
+
 # Hi, I'm Denys Ilchenko 👋
 
 **Junior Software Engineer & CS Student (Ireland) · Full-Stack (.NET / Next.js) & Local AI Systems**

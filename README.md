@@ -2,7 +2,7 @@
 
 # Hi, I'm Denys Ilchenko 👋
 
-**Junior Software Engineer & CS Student (Ireland) · Full-Stack (.NET / Next.js) & Local AI Systems**
+**Software Development & Cloud Student (QQI L5) · Ireland · Full-Stack (.NET / Next.js) & Local AI Systems**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-denys1209.github.io-3FB950?style=flat-square&logo=githubpages&logoColor=white)](https://denys1209.github.io/PersonalWebsite/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Denys%20Ilchenko-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/denys-ilchenko-24637b288/)

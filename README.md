@@ -5,7 +5,7 @@
 **Software Development & Cloud Student (QQI L5) · Ireland · Full-Stack (.NET / Next.js) & Local AI Systems**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-denys1209.github.io-3FB950?style=flat-square&logo=githubpages&logoColor=white)](https://denys1209.github.io/PersonalWebsite/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Denys%20Ilchenko-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/denys-ilchenko-24637b288/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Denys%20Ilchenko-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/denys-ilchenko-dev/)
 [![Email](https://img.shields.io/badge/Email-dentef767@gmail.com-4285F4?style=flat-square&logo=gmail&logoColor=white)](mailto:dentef767@gmail.com)
 [![Kaggle](https://img.shields.io/badge/Kaggle-dentef-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/dentef)
 [![YouTube](https://img.shields.io/badge/YouTube-@blackFoxiCode-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@blackFoxiCode)
